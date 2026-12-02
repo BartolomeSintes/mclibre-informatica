@@ -4,7 +4,7 @@
 /*                                          */
 /* CSS curso: Temas de informática          */
 /*                                          */
-/* 30 de septiembre de 2021                 */
+/* 2 de diciembre de 2026                   */
 /*                                          */
 
 /* CSS comun */
@@ -55,14 +55,18 @@ h4 {
   font-weight: bold;
 }
 
-h2, h3, h4 {
+h2,
+h3,
+h4 {
   clear: both;
 }
 
-pre, pre code {
+pre,
+pre code {
   margin-top: 0;
   margin-bottom: 0;
-  font-family: "Consolas", monospace;  /* Chrome user agent style sheet */
+  font-family: "Consolas", monospace;
+  /* Chrome user agent style sheet */
   line-height: 120%;
 }
 
@@ -83,7 +87,7 @@ p.aviso {
   border-left: 2px red solid;
   margin: 10px;
   padding: 10px;
-  color:red;
+  color: red;
 }
 
 p.ultmod {
@@ -119,6 +123,19 @@ p.inline-con-borde {
 
 .mcl-svg-figura {
   text-align: center;
+}
+
+.mcl-svg-diagrama-temporal-desplazable {
+  width: 100%;
+  margin-inline: auto;
+  min-width: 200px;
+  padding-bottom: 5px;
+  overflow-x: auto;
+}
+
+.mcl-svg-diagrama-temporal-desplazable svg {
+  display: block;
+  margin-inline: auto;
 }
 
 img.derecha {
@@ -160,13 +177,16 @@ a img {
   text-align: center;
 }
 
-.captura img, .captura svg {
+.captura img,
+.captura svg {
   width: auto;
   max-width: 100%;
   height: auto;
 }
 
-.captura img, .captura svg, .captura iframe {
+.captura img,
+.captura svg,
+.captura iframe {
   border: black 2px dotted;
   padding: 5px;
   vertical-align: middle;
@@ -232,11 +252,12 @@ div.filaflex.nogrow div:not([class="icono"]) {
   flex-grow: 0;
 }
 
-div.filaflex.nogrow h2, div.filaflex.nogrow h3 {
+div.filaflex.nogrow h2,
+div.filaflex.nogrow h3 {
   margin: 0;
 }
 
-div.filaflex > div:not([class="icono"]) {
+div.filaflex>div:not([class="icono"]) {
   width: 100px;
   flex-grow: 1;
 }
@@ -295,7 +316,9 @@ div.filaflex pre {
   white-space: pre-wrap;
 }
 
-div.codigo, div[class^="resultado"], div[class^="enunciado"] {
+div.codigo,
+div[class^="resultado"],
+div[class^="enunciado"] {
   clear: both;
   border: 2px black solid;
   margin: 5px 10px;
@@ -348,7 +371,8 @@ table.mcl-listado tr.cabecera td {
   font-weight: bolder;
 }
 
-table.mcl-franjas thead tr, table.mcl-franjas tbody tr:nth-child(even) {
+table.mcl-franjas thead tr,
+table.mcl-franjas tbody tr:nth-child(even) {
   background-color: #eee;
   color: black;
 }
@@ -359,7 +383,9 @@ table.mcl-centrado {
   text-align: left;
 }
 
-td.mcl-centrado, th.mcl-centrado, tbody.mcl-centrado {
+td.mcl-centrado,
+th.mcl-centrado,
+tbody.mcl-centrado {
   text-align: center;
 }
 
@@ -367,7 +393,8 @@ table.tabla-con-borde {
   border: #B2B2B2 1px solid;
 }
 
-table.tabla-con-borde td, table.tabla-con-borde th {
+table.tabla-con-borde td,
+table.tabla-con-borde th {
   border: black 1px solid;
 }
 
@@ -375,7 +402,8 @@ th {
   text-align: center;
 }
 
-ol, ul {
+ol,
+ul {
   margin-top: 3px;
   margin-bottom: 6px;
   padding-left: 1.5em;
@@ -402,7 +430,7 @@ div.mcl-diapo {
   line-height: 110%;
 }
 
-div.mcl-diapo > div {
+div.mcl-diapo>div {
   position: relative;
   width: 99%;
   height: 98%;
@@ -417,7 +445,9 @@ div.mcl-diapo p.control {
 
 /* Enlaces a normas */
 
-h2.con-aside, h3.con-aside, h4-con-aside {
+h2.con-aside,
+h3.con-aside,
+h4-con-aside {
   float: left;
 }
 
@@ -426,7 +456,7 @@ h2.con-aside, h3.con-aside, h4-con-aside {
   margin-left: 10px;
 }
 
-.enlace-norma > p {
+.enlace-norma>p {
   float: left;
   text-align: center;
   margin-left: 10px;
@@ -436,7 +466,7 @@ h2.con-aside, h3.con-aside, h4-con-aside {
   text-decoration: none;
 }
 
-.enlace-norma + p {
+.enlace-norma+p {
   clear: left;
 }
 
@@ -563,7 +593,8 @@ h2.con-aside, h3.con-aside, h4-con-aside {
     padding-left: 2em;
   }
 
-  nav ul li, nav ol li {
+  nav ul li,
+  nav ol li {
     margin: 0 0 0.1em 0.1em;
   }
 
@@ -577,7 +608,8 @@ h2.con-aside, h3.con-aside, h4-con-aside {
     padding-left: 1em;
   }
 
-  nav ul ul li, nav ol ol li {
+  nav ul ul li,
+  nav ol ol li {
     margin: 0;
   }
 }
@@ -618,72 +650,194 @@ h2.con-aside, h3.con-aside, h4-con-aside {
 
 /* Lenguajes pendientes de incluir en highlight.js */
 
-code.language-configuracion {
-}
+code.language-configuracion {}
 
-code.language-shell {
-}
+code.language-shell {}
 
-code.language-sql {
-}
+code.language-sql {}
 
 /* Clases para fragmentos de codigo en texto */
 
 /* Estilo para HTML imitando a Visual Studio Code con tema Light+ */
 
-.html-eti        { color: #911F00; }
-.html-atri       { color: #FF0000; }
-.html-atri-valor { color: #0000FF; }
+.html-eti {
+  color: #911F00;
+}
+
+.html-atri {
+  color: #FF0000;
+}
+
+.html-atri-valor {
+  color: #0000FF;
+}
 
 /* Estilo para CSS imitando a Visual Studio Code con tema Light+ */
 
-.css-sele    { color: #800000; }
-.css-prop    { color: #FF0000; }
-.css-feature { color: #FF0000; }
-.css-valor   { color: #E88501; }
-.css-numero  { color: #008000; }
-.css-unidad  { color: #008000; }
-.css-pseudo  { color: #800000; }
-.css-arroba  { color: #AF00DB; }
-.css-funcion { color: #4700FF; }
+.css-sele {
+  color: #800000;
+}
+
+.css-prop {
+  color: #FF0000;
+}
+
+.css-feature {
+  color: #FF0000;
+}
+
+.css-valor {
+  color: #E88501;
+}
+
+.css-numero {
+  color: #008000;
+}
+
+.css-unidad {
+  color: #008000;
+}
+
+.css-pseudo {
+  color: #800000;
+}
+
+.css-arroba {
+  color: #AF00DB;
+}
+
+.css-funcion {
+  color: #4700FF;
+}
 
 /* Estilo para Python imitando a IDLE */
 
-.idle-prompt { color: #770000; }
-.idle-resp   { color: #0000FF; }
-.idle-rese   { color: #FF7700; }
-.idle-cade   { color: #00AA00; }
-.idle-erro   { color: #FF0000; }
-.idle-errbg  { background-color: #FC7674; }
-.idle-func   { color: #800080; }
-.idle-fundef { color: #0000FF; }
-.idle-come   { color: #FF0000; }
-.idle-menu   { background-color: #D4D0C8; font-family: serif;}
-.idle-otro   { color: black; }
+.idle-prompt {
+  color: #770000;
+}
+
+.idle-resp {
+  color: #0000FF;
+}
+
+.idle-rese {
+  color: #FF7700;
+}
+
+.idle-cade {
+  color: #00AA00;
+}
+
+.idle-erro {
+  color: #FF0000;
+}
+
+.idle-errbg {
+  background-color: #FC7674;
+}
+
+.idle-func {
+  color: #800080;
+}
+
+.idle-fundef {
+  color: #0000FF;
+}
+
+.idle-come {
+  color: #FF0000;
+}
+
+.idle-menu {
+  background-color: #D4D0C8;
+  font-family: serif;
+}
+
+.idle-otro {
+  color: black;
+}
 
 /* Estilo para XML imitando a XML Copy Editor*/
 
-.xml-tag     { color: #0000FF; } /* any tag from "<" till ">"  */
-.xml-attr    { color: #FC0204; } /* tag's attribute            */
-.xml-pi      { color: #0000FF; }
-.xml-comment { color: #808080; } /* comment                    */
-.xsl-i       { color: #0000FF; }
-.xsl-atri    { color: #FC0204; }
+.xml-tag {
+  color: #0000FF;
+}
+
+/* any tag from "<" till ">"  */
+.xml-attr {
+  color: #FC0204;
+}
+
+/* tag's attribute            */
+.xml-pi {
+  color: #0000FF;
+}
+
+.xml-comment {
+  color: #808080;
+}
+
+/* comment                    */
+.xsl-i {
+  color: #0000FF;
+}
+
+.xsl-atri {
+  color: #FC0204;
+}
 
 /* Estilo para PHP imitando a Eclipse for PHP developers */
 
-.php-con { font-weight: bold; } /* Constante                    */
-.php-del { font-weight: bold; } /* Delimitador de fragmento php */
-.php-dir { font-weight: bold; } /* Directiva de php.ini         */
-.php-fun { font-weight: bold; } /* Funcion                      */
-.php-ope { font-weight: bold; } /* Operador                     */
-.php-res { font-weight: bold; color: rgb(127,  0, 85) } /* Palabra reservada            */
-.php-var { font-weight: bold; } /* Variable                     */
+.php-con {
+  font-weight: bold;
+}
+
+/* Constante                    */
+.php-del {
+  font-weight: bold;
+}
+
+/* Delimitador de fragmento php */
+.php-dir {
+  font-weight: bold;
+}
+
+/* Directiva de php.ini         */
+.php-fun {
+  font-weight: bold;
+}
+
+/* Funcion                      */
+.php-ope {
+  font-weight: bold;
+}
+
+/* Operador                     */
+.php-res {
+  font-weight: bold;
+  color: rgb(127, 0, 85)
+}
+
+/* Palabra reservada            */
+.php-var {
+  font-weight: bold;
+}
+
+/* Variable                     */
 
 /* CSS especifico apuntes Temas de informática */
 
-dt { font-weight: bold; clear: both; margin-top: 10px; }
-dt img { float: right; margin-left: 10px; margin-bottom: 5px; }
+dt {
+  font-weight: bold;
+  clear: both;
+  margin-top: 10px;
+}
+
+dt img {
+  float: right;
+  margin-left: 10px;
+  margin-bottom: 5px;
+}
 
 /* Portada */
 
@@ -749,61 +903,209 @@ div.portada ul li:first-child {
 
 /* Estilo para HTML imitando a Visual Studio Code con tema Light+ */
 
-.html-eti        { color: #911F00; fill: #911F00; }
-.html-atri       { color: #FF0000; fill: #FF0000; }
-.html-atri-valor { color: #0000FF; fill: #0000FF; }
+.html-eti {
+  color: #911F00;
+  fill: #911F00;
+}
+
+.html-atri {
+  color: #FF0000;
+  fill: #FF0000;
+}
+
+.html-atri-valor {
+  color: #0000FF;
+  fill: #0000FF;
+}
 
 /* Estilo para CSS imitando a Visual Studio Code con tema Light+ */
 
-.css-sele    { color: #800000; fill: #800000; }
-.css-prop    { color: #FF0000; fill: #FF0000; }
-.css-feature { color: #FF0000; fill: #FF0000; }
-.css-valor   { color: #0451A5; fill: #0451A5; }
-.css-numero  { color: #008000; fill: #008000; }
-.css-unidad  { color: #008000; fill: #008000; }
-.css-pseudo  { color: #800000; fill: #800000; }
-.css-arroba  { color: #AF00DB; fill: #AF00DB; }
-.css-funcion { color: #4700FF; fill: #4700FF; }
+.css-sele {
+  color: #800000;
+  fill: #800000;
+}
+
+.css-prop {
+  color: #FF0000;
+  fill: #FF0000;
+}
+
+.css-feature {
+  color: #FF0000;
+  fill: #FF0000;
+}
+
+.css-valor {
+  color: #0451A5;
+  fill: #0451A5;
+}
+
+.css-numero {
+  color: #008000;
+  fill: #008000;
+}
+
+.css-unidad {
+  color: #008000;
+  fill: #008000;
+}
+
+.css-pseudo {
+  color: #800000;
+  fill: #800000;
+}
+
+.css-arroba {
+  color: #AF00DB;
+  fill: #AF00DB;
+}
+
+.css-funcion {
+  color: #4700FF;
+  fill: #4700FF;
+}
 
 /* Estilo para Python imitando a IDLE */
 
-.idle-prompt { color: #770000; }
-.idle-resp   { color: #0000FF; }
-.idle-rese   { color: #FF7700; }
-.idle-cade   { color: #00AA00; }
-.idle-erro   { color: #FF0000; }
-.idle-errbg  { background-color: #FC7674; }
-.idle-func   { color: #800080; }
-.idle-fundef { color: #0000FF; }
-.idle-come   { color: #FF0000; }
-.idle-menu   { background-color: #D4D0C8; font-family: serif;}
-.idle-otro   { color: black; }
+.idle-prompt {
+  color: #770000;
+}
+
+.idle-resp {
+  color: #0000FF;
+}
+
+.idle-rese {
+  color: #FF7700;
+}
+
+.idle-cade {
+  color: #00AA00;
+}
+
+.idle-erro {
+  color: #FF0000;
+}
+
+.idle-errbg {
+  background-color: #FC7674;
+}
+
+.idle-func {
+  color: #800080;
+}
+
+.idle-fundef {
+  color: #0000FF;
+}
+
+.idle-come {
+  color: #FF0000;
+}
+
+.idle-menu {
+  background-color: #D4D0C8;
+  font-family: serif;
+}
+
+.idle-otro {
+  color: black;
+}
 
 /* Estilo para XML imitando a XML Copy Editor*/
 
-.xml-tag     { color: #0000FF; } /* any tag from "<" till ">"  */
-.xml-attr    { color: #FC0204; } /* tag's attribute            */
-.xml-pi      { color: #0000FF; }
-.xml-comment { color: #808080; } /* comment                    */
-.xsl-i       { color: #0000FF; }
-.xsl-atri    { color: #FC0204; }
+.xml-tag {
+  color: #0000FF;
+}
+
+/* any tag from "<" till ">"  */
+.xml-attr {
+  color: #FC0204;
+}
+
+/* tag's attribute            */
+.xml-pi {
+  color: #0000FF;
+}
+
+.xml-comment {
+  color: #808080;
+}
+
+/* comment                    */
+.xsl-i {
+  color: #0000FF;
+}
+
+.xsl-atri {
+  color: #FC0204;
+}
 
 /* Estilo para PHP imitando a Eclipse for PHP developers */
 
-.php-con { font-weight: bold; } /* Constante                    */
-.php-del { font-weight: bold; } /* Delimitador de fragmento php */
-.php-dir { font-weight: bold; } /* Directiva de php.ini         */
-.php-fun { font-weight: bold; } /* Funcion                      */
-.php-ope { font-weight: bold; } /* Operador                     */
-.php-res { font-weight: bold; color: rgb(127,  0, 85) } /* Palabra reservada            */
-.php-var { font-weight: bold; } /* Variable                     */
+.php-con {
+  font-weight: bold;
+}
+
+/* Constante                    */
+.php-del {
+  font-weight: bold;
+}
+
+/* Delimitador de fragmento php */
+.php-dir {
+  font-weight: bold;
+}
+
+/* Directiva de php.ini         */
+.php-fun {
+  font-weight: bold;
+}
+
+/* Funcion                      */
+.php-ope {
+  font-weight: bold;
+}
+
+/* Operador                     */
+.php-res {
+  font-weight: bold;
+  color: rgb(127, 0, 85)
+}
+
+/* Palabra reservada            */
+.php-var {
+  font-weight: bold;
+}
+
+/* Variable                     */
 
 /* Estilo para JSON imitando a Visual Studio Code con tema Light+ */
 
-.json         { color: #008000; }          /* sin etiqueta              */
-.json-atri    { color: #0451A5; }          /* Tags, attributes, configs */
-.json-literal { color: #0000FF; }          /* Tags, attributes, configs */
-.json-numero  { color: #008000; }          /* General                   */
-.json-cadena  { color: #A31515; }          /* General                   */
+.json {
+  color: #008000;
+}
+
+/* sin etiqueta              */
+.json-atri {
+  color: #0451A5;
+}
+
+/* Tags, attributes, configs */
+.json-literal {
+  color: #0000FF;
+}
+
+/* Tags, attributes, configs */
+.json-numero {
+  color: #008000;
+}
+
+/* General                   */
+.json-cadena {
+  color: #A31515;
+}
+
+/* General                   */
 
 /* CSS especifico apuntes Informática */
